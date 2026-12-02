@@ -1,7 +1,8 @@
 # EMBERFALL
 
-[![make.fun rank](https://make.fun/badge/rank/arcade-game-20261201.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![make.fun reward](https://make.fun/badge/reward/arcade-game-20261201.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/prabowo888888-cmyk/arcade-game-20261201/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/prabowo888888-cmyk/arcade-game-20261201/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
 Night has fallen over the ridge, and the sky is raining fire. In EMBERFALL you
 are the lantern keeper of a small hilltop town: a basket of warm light in your
